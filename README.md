@@ -58,7 +58,7 @@ Built with **Streamlit, LangChain, Groq LLM, and ChromaDB**, this project helps 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/referralcraft-ai.git
+git clone https://github.com/Brohan-Tech/ReferalCraftAI.git
 cd referralcraft-ai
 ```
 
