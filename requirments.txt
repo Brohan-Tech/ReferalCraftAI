@@ -1,0 +1,7 @@
+streamlit
+langchain-community
+langchain-core
+langchain-groq
+chromadb
+pandas
+python-dotenv
